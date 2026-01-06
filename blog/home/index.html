@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inko - Blog Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h1>Inko</h1>
+            <p>Your AI Blog Manager</p>
+        </div>
+
+        <a href="/blog/home/index.html" class="nav-item active">
+            <div class="nav-icon">🏠</div>
+            <span>Dashboard</span>
+        </a>
+
+        <a href="/blog/chat/chat.html" class="nav-item">
+            <div class="nav-icon">✍️</div>
+            <span>Write Blog</span>
+        </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="welcome">
+            <h2>Welcome back <span class="wave">👋</span></h2>
+            <p>Here's your blog writing workspace</p>
+        </div>
+
+        <h3 class="section-title">Quick Actions</h3>
+        <div class="quick-actions">
+            <div class="action-card" onclick="window.location.href='/blog/chat/chat.html'">
+                <h3>
+                    <div class="action-icon">✍️</div>
+                    Write New Blog
+                </h3>
+                <p>Start creating amazing blog posts with AI assistance</p>
+                <a class="action-link">Get Started →</a>
+            </div>
+        </div>
+
+
+        <div class="pro-tip">
+            <h4>💡 Pro Tip</h4>
+            <p>Use the AI chat to brainstorm ideas, get writing suggestions, and generate high-quality blog content in
+                seconds. Choose your preferred length and let Inko handle the rest!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
