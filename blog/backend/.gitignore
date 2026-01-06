@@ -2,3 +2,7 @@
 inko_blogs.db
 main.ipynb
 list_models.py
+.env
+blog/backend/.env
+backend/.env
+.venv/
